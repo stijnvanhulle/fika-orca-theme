@@ -55,7 +55,7 @@
     "--chat-user-message": "#30302e",
     "--chat-bold-foreground": "#ffffff",
     "--chat-muted-foreground": "#b0aea5",
-    "--chat-inline-code": "#1f1e1d",
+    "--chat-inline-code": "#ffffff0f",
     "--chat-code-block": "#1f1e1d",
     "--chat-selection": "#f5851766",
     "--chat-selection-foreground": "#ffffff",
@@ -71,7 +71,7 @@
     "--git-decoration-untracked": "#14b8a6",
     "--git-decoration-copied": "#9d89ee",
     "--git-decoration-ignored": "#87867f",
-    "--chat-inline-code-border": "#3d3d3a"
+    "--chat-inline-code-border": "transparent"
   },
   "tokenColors": [
     {
