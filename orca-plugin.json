@@ -1,0 +1,44 @@
+{
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "kubb-studio-theme",
+  "name": "Kubb Studio",
+  "version": "0.1.0",
+  "description": "Warm neutrals and Kubb orange from Kubb Studio, in dark and light, for the interface, code and terminal.",
+  "license": "MIT",
+  "repository": "https://github.com/stijnvanhulle/orca--theme",
+  "homepage": "https://kubb.studio",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "kubb-studio-dark",
+        "title": "Kubb Studio Dark",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "kubb-studio-light",
+        "title": "Kubb Studio Light",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "kubb-studio-dark",
+        "title": "Kubb Studio Dark",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "kubb-studio-light",
+        "title": "Kubb Studio Light",
+        "path": "terminal/light.json"
+      }
+    ]
+  },
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Kubb Studio Dark and Light in Orca: warm neutral surfaces with Kubb orange keywords, tabs and focus rings"
+  }
+}
