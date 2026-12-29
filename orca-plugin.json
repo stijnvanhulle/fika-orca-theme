@@ -1,44 +1,43 @@
 {
   "manifestVersion": 2,
   "execution": "data",
-  "id": "kubb-theme",
-  "name": "Kubb",
+  "id": "fika-theme",
+  "name": "Fika",
   "version": "0.1.0",
-  "description": "Warm neutrals and Kubb orange, in dark and light, for the interface, code and terminal.",
+  "description": "Warm neutrals with a single orange accent, in dark and light, for the interface, code and terminal.",
   "license": "MIT",
-  "repository": "https://github.com/stijnvanhulle/orca-theme",
-  "homepage": "https://kubb.dev",
+  "repository": "https://github.com/stijnvanhulle/fika-orca-theme",
   "engines": {
     "orca": ">=1.4.246"
   },
   "contributes": {
     "themes": [
       {
-        "id": "kubb-dark",
-        "title": "Kubb Dark",
+        "id": "fika-dark",
+        "title": "Fika Dark",
         "path": "themes/dark.json"
       },
       {
-        "id": "kubb-light",
-        "title": "Kubb Light",
+        "id": "fika-light",
+        "title": "Fika Light",
         "path": "themes/light.json"
       }
     ],
     "terminalThemes": [
       {
-        "id": "kubb-dark",
-        "title": "Kubb Dark",
+        "id": "fika-dark",
+        "title": "Fika Dark",
         "path": "terminal/dark.json"
       },
       {
-        "id": "kubb-light",
-        "title": "Kubb Light",
+        "id": "fika-light",
+        "title": "Fika Light",
         "path": "terminal/light.json"
       }
     ]
   },
   "cover": {
     "path": "images/cover.png",
-    "alt": "Kubb Dark and Kubb Light in Orca: a sample Petstore project with warm neutral panels, Kubb orange buttons and links, and muted code chips"
+    "alt": "Fika Dark and Fika Light in Orca: a sample Petstore project with warm neutral panels, orange buttons and links, and muted code chips"
   }
 }
