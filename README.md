@@ -15,8 +15,10 @@ Dark and light themes for [Orca](https://orca.dev): warm neutrals with a single 
 
 | Role | Dark | Light |
 | --- | --- | --- |
-| Sidebars and tab strip | `#1f1e1d` neutral-950 | `#f5f4ef` neutral-100 |
-| Main panel and editor | `#262624` neutral-900 | `#faf9f5` neutral-50 |
+| Sidebars | `#1a1918` | `#f5f4ef` neutral-100 |
+| Tab strip | `#1f1e1d` neutral-950 | `#f5f4ef` neutral-100 |
+| Chat and editor | `#1f1e1d` neutral-950 | `#faf9f5` neutral-50 |
+| Composer and cards | `#262624` neutral-900 | `#faf9f5` neutral-50 |
 | Text | `#e8e6dc` neutral-200 | `#3d3d3a` neutral-700 |
 | Strong text | `#ffffff` | `#262624` neutral-900 |
 | Borders | `#dedcd1` at 15% | `#1f1e1d` at 12% |
