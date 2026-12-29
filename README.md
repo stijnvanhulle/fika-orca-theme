@@ -1,19 +1,19 @@
-# Kubb Studio theme for Orca
+# Kubb theme for Orca
 
-Dark and light themes for [Orca](https://orca.dev) based on the colors of [Kubb Studio](https://kubb.studio).
+Dark and light themes for [Orca](https://orca.dev) in the [Kubb](https://kubb.dev) style: warm neutrals and Kubb orange.
 
-![Kubb Studio Dark and Light in Orca](images/cover.png)
+![Kubb Dark and Light in Orca](images/cover.png)
 
 ## What it includes
 
 | Contribution | Dark | Light |
 | --- | --- | --- |
-| App theme (interface and code colors) | Kubb Studio Dark | Kubb Studio Light |
-| Terminal theme | Kubb Studio Dark | Kubb Studio Light |
+| App theme (interface and code colors) | Kubb Dark | Kubb Light |
+| Terminal theme | Kubb Dark | Kubb Light |
 
 ## Palette
 
-The values come from Kubb Studio's CSS custom properties (`--kubb-color-*`).
+The values come from Kubb's design tokens (`--kubb-color-*`).
 
 | Role | Dark | Light |
 | --- | --- | --- |
@@ -28,8 +28,8 @@ Every text and surface pair is at least 4.5:1 contrast, so Orca applies all of t
 
 ## Install
 
-1. In Orca, open **Settings → Plugins** and search for **Kubb Studio**.
-2. Open **Settings → Appearance**. Pick **Kubb Studio Dark** as the dark theme and **Kubb Studio Light** as the light theme.
+1. In Orca, open **Settings → Plugins** and search for **Kubb**.
+2. Open **Settings → Appearance**. Pick **Kubb Dark** as the dark theme and **Kubb Light** as the light theme.
 3. Pick the matching terminal theme in the same place.
 
 ## Develop
