@@ -54,6 +54,23 @@ orca plugin dev watch .
 
 The watch command loads this folder as a development plugin and reloads it on save.
 
+## Release
+
+Releases use [Changesets](https://github.com/changesets/changesets). Do not edit the version by hand.
+
+1. Describe each change that users will notice, and commit the new file in `.changeset/` with the change:
+
+   ```bash
+   pnpm install
+   ```
+
+   ```bash
+   pnpm changeset
+   ```
+
+2. When the change is on `main`, the Release workflow opens a pull request named `ci(changesets): version packages`. It sets the version in `package.json` and `orca-plugin.json`, and updates `CHANGELOG.md`.
+3. Merge that pull request. The workflow tags the commit `v<version>` and creates the GitHub release. Orca finds the new version through the tag.
+
 ## License
 
 MIT
