@@ -70,7 +70,7 @@
     "--git-decoration-renamed": "#155dfc",
     "--git-decoration-untracked": "#0f766e",
     "--git-decoration-copied": "#4f46e5",
-    "--git-decoration-ignored": "#87867f",
+    "--git-decoration-ignored": "#6b6a64",
     "--chat-inline-code-border": "transparent"
   },
   "tokenColors": [
