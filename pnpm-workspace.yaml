@@ -1,1 +1,1 @@
-minimumReleaseAge: 2880 # 48 hours, matches CI's SAFE_CHAIN_MINIMUM_PACKAGE_AGE_HOURS
+minimumReleaseAge: 2880 # minutes. pnpm refuses an npm package published in the last 48 hours.
