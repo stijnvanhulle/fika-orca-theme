@@ -20,7 +20,7 @@
     "--border": "#1f1e1d1f",
     "--floating-border": "#1f1e1d1f",
     "--menu-separator": "#e8e6dc",
-    "--input": "#d1cfc5",
+    "--input": "#b9b8b1",
     "--ring": "#bc4c00",
     "--chart-1": "#bc4c00",
     "--chart-2": "oklch(62.3% 0.214 259.815)",
