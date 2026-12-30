@@ -22,7 +22,7 @@ Dark and light themes for [Orca](https://orca.dev): warm neutrals with a single 
 | Strong text | `#ffffff` | `#262624` neutral-900 |
 | Borders | `#dedcd1` at 15% | `#1f1e1d` at 12% |
 | Primary and links | `#f58517` | `#bc4c00` |
-| Focus ring | `#f58517` at 25% | `#bc4c00` at 25% |
+| Focus ring | `#f58517` | `#bc4c00` |
 | Success / warning / danger / info | `#05df72` / `#fdc700` / `#ff6467` / `#51a2ff` | `#016630` / `#894b00` / `#c10007` / `#155dfc` |
 | Code: keywords / types / functions / strings | `#ff7b72` / `#79c0ff` / `#d2a8ff` / `#a5d6ff` | `#cf222e` / `#0550ae` / `#8250df` / `#0a3069` |
 
