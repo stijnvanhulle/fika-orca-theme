@@ -36,6 +36,7 @@
       }
     ]
   },
+  "icon": "images/icon.png",
   "cover": {
     "path": "images/cover.png",
     "alt": "Fika Dark and Fika Light in Orca: a sample Petstore project with warm neutral panels, orange buttons and links, and muted code chips"
