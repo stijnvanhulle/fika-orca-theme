@@ -3,7 +3,7 @@
   "execution": "data",
   "id": "fika-theme",
   "name": "Fika",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Warm neutrals with a single orange accent, in dark and light, for the interface, code and terminal.",
   "license": "MIT",
   "repository": "https://github.com/stijnvanhulle/fika-orca-theme",
