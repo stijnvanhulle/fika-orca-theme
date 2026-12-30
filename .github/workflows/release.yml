@@ -8,6 +8,7 @@ on:
       - 'orca-plugin.json'
       - 'package.json'
       - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
       - '.github/workflows/release.yml'
   workflow_dispatch:
 
