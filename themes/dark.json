@@ -52,7 +52,7 @@
     "--tab-inactive-foreground": "#b0aea5",
     "--split-divider": "#dedcd126",
     "--split-divider-hover": "#f58517",
-    "--chat-user-message": "#30302e",
+    "--chat-user-message": "#383735",
     "--chat-bold-foreground": "#ffffff",
     "--chat-muted-foreground": "#b0aea5",
     "--chat-inline-code": "#ffffff0f",
