@@ -36,8 +36,47 @@
       }
     ]
   },
+  "icon": "images/icon.png",
   "cover": {
     "path": "images/cover.png",
     "alt": "Fika Dark and Fika Light in Orca: a sample Petstore project with warm neutral panels, orange buttons and links, and muted code chips"
-  }
+  },
+  "screenshots": [
+    {
+      "path": "images/screenshots/dark-chat.png",
+      "alt": "Fika Dark in Orca: a chat with the request in a raised bubble, then a reply with inline code, a code block, a table and a changed-files card",
+      "caption": "Chat: your message, code, a table and the changed files",
+      "theme": "dark"
+    },
+    {
+      "path": "images/screenshots/light-chat.png",
+      "alt": "Fika Light in Orca: a chat with the request in a raised bubble, then a reply with inline code, a code block, a table and a changed-files card",
+      "caption": "Chat: your message, code, a table and the changed files",
+      "theme": "light"
+    },
+    {
+      "path": "images/screenshots/dark-editor.png",
+      "alt": "Fika Dark in Orca: a TypeScript file in the editor, with the workspace list on the left and the file explorer on the right",
+      "caption": "Editor: code colors, with git status in the file explorer",
+      "theme": "dark"
+    },
+    {
+      "path": "images/screenshots/light-editor.png",
+      "alt": "Fika Light in Orca: a TypeScript file in the editor, with the workspace list on the left and the file explorer on the right",
+      "caption": "Editor: code colors, with git status in the file explorer",
+      "theme": "light"
+    },
+    {
+      "path": "images/screenshots/dark-terminal.png",
+      "alt": "Fika Dark in Orca: a terminal showing git status, a test run with one failure, and a git diff in the Fika Dark terminal colors",
+      "caption": "Terminal: the matching terminal theme",
+      "theme": "dark"
+    },
+    {
+      "path": "images/screenshots/light-terminal.png",
+      "alt": "Fika Light in Orca: a terminal showing git status, a test run with one failure, and a git diff in the Fika Light terminal colors",
+      "caption": "Terminal: the matching terminal theme",
+      "theme": "light"
+    }
+  ]
 }

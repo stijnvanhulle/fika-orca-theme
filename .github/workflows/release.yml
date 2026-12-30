@@ -1,0 +1,90 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.changeset/**'
+      - 'orca-plugin.json'
+      - 'package.json'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/release.yml'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  version:
+    name: Version packages
+    if: github.repository_owner == 'stijnvanhulle'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    outputs:
+      release: ${{ steps.release.outputs.release }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: kubb-labs/config/.github/setup@581bb7927752df62f5fd1d392414116b790c63e9 # main
+        with:
+          cache: 'false'
+      - id: changesets
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
+        with:
+          version-script: pnpm run changeset:version
+          commit-message: 'ci(changesets): version packages'
+          pr-title: 'ci(changesets): version packages'
+          create-github-releases: false
+          push-git-tags: false
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check whether this version needs a release
+        id: release
+        env:
+          HAS_CHANGESETS: ${{ steps.changesets.outputs.has-changesets }}
+        run: |
+          if [ "$HAS_CHANGESETS" = 'true' ]; then
+            exit 0
+          fi
+          version="$(jq -r .version orca-plugin.json)"
+          if [ "$version" != "$(jq -r .version package.json)" ]; then
+            echo "::error::orca-plugin.json is at $version but package.json is not. Run pnpm changeset:version."
+            exit 1
+          fi
+          git fetch --tags origin
+          if git rev-parse "v${version}" >/dev/null 2>&1; then
+            exit 0
+          fi
+          echo 'release=true' >> "$GITHUB_OUTPUT"
+
+  tag:
+    name: Tag and release
+    needs: [version]
+    if: github.repository_owner == 'stijnvanhulle' && needs.version.outputs.release == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      # Orca's plugin directory lists the commit that the v<version> tag points to.
+      - name: Tag the version
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="v$(jq -r .version orca-plugin.json)"
+          git fetch --tags origin
+          if git rev-parse "$tag" >/dev/null 2>&1; then
+            exit 0
+          fi
+          git tag "$tag"
+          git push origin "$tag"
+          gh release create "$tag" --title "$tag" --generate-notes
