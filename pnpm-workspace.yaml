@@ -1,0 +1,1 @@
+minimumReleaseAge: 2880 # minutes. pnpm refuses an npm package published in the last 48 hours.
