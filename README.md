@@ -11,6 +11,14 @@ Dark and light themes for [Orca](https://orca.dev): warm neutrals with a single 
 | App theme (interface and code colors) | Fika Dark | Fika Light |
 | Terminal theme | Fika Dark | Fika Light |
 
+## Screenshots
+
+| Fika Dark | Fika Light |
+| --- | --- |
+| ![Chat in Fika Dark](images/screenshots/dark-chat.png) | ![Chat in Fika Light](images/screenshots/light-chat.png) |
+| ![Editor in Fika Dark](images/screenshots/dark-editor.png) | ![Editor in Fika Light](images/screenshots/light-editor.png) |
+| ![Terminal in Fika Dark](images/screenshots/dark-terminal.png) | ![Terminal in Fika Light](images/screenshots/light-terminal.png) |
+
 ## Palette
 
 | Role | Dark | Light |
